@@ -12,5 +12,5 @@ metadata:
     node-role.kubernetes.io/virt-node: ""
     cluster.ocs.openshift.io/openshift-storage: ""
     node-role.kubernetes.io/storage-node: ""
-  name: storm3
+  name: storm3.coe.muc.redhat.com
 spec: {}
