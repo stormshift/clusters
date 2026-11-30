@@ -6,7 +6,8 @@ metadata:
   labels:
     topology.kubernetes.io/zone: muc-a
     failure-domain.beta.kubernetes.io/zone: muc-a
+    node-role.kubernetes.io/virt-node: ""
     node.kubernetes.io/instance-type: "Dell-Power-Edge-RS740"
     beta.kubernetes.io/instance-type: "Dell-Power-Edge-RS740"
-  name: inf4
+  name: inf4.coe.muc.redhat.com
 spec: {}
