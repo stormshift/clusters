@@ -5,4 +5,5 @@ resources:
 - namespace.yaml
 - operatorgroup.yaml
 - subscription.yaml
-- kube-descheduler.yaml
+# replaced by auto pilot
+#- kube-descheduler.yaml
