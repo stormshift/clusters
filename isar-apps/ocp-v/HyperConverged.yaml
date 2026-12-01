@@ -23,3 +23,15 @@ spec:
     batchEvictionSize: 1
     workloadUpdateMethods:
     - LiveMigrate
+  featureGates:	
+    alignCPUs: false	
+    containerPathVolumes: false	
+    decentralizedLiveMigration: true	
+    declarativeHotplugVolumes: false	
+    deployKubeSecondaryDNS: false	
+    disableMDevConfiguration: false	
+    downwardMetrics: false	
+    enableMultiArchBootImageImport: false	
+    incrementalBackup: false	
+    objectGraph: false	
+    persistentReservation: false
