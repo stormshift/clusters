@@ -11,6 +11,6 @@ metadata:
 spec:
   sourceNamespace: openshift-marketplace
   source: redhat-operators
-  channel: release-2.17
+  channel: stable-5.0
   installPlanApproval: Manual
   name: advanced-cluster-management
