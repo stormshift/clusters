@@ -14,8 +14,6 @@ spec:
     pciHostDevices:
     - pciDeviceSelector: "1137:0043"
       resourceName: "cisco.com/VIC_1225"
-  featureGates:
-    deployTektonTaskResources: true
   liveMigrationConfig:
     allowAutoConverge: true
 # For vmStateStorage, we need to use cephfs because netapp cant do 12MB PVCs:
