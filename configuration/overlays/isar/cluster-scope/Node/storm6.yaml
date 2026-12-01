@@ -9,8 +9,8 @@ metadata:
     failure-domain.beta.kubernetes.io/zone: muc-c
     node.kubernetes.io/instance-type: "Dell-PowerEdge-R730"
     beta.kubernetes.io/instance-type: "Dell-PowerEdge-R730"
-    node-role.kubernetes.io/virt-node: ""
+    #node-role.kubernetes.io/virt-node: ""
     cluster.ocs.openshift.io/openshift-storage: ""
     node-role.kubernetes.io/storage-node: ""
-  name: storm6
+  name: storm6.coe.muc.redhat.com
 spec: {}
