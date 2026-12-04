@@ -10,5 +10,5 @@ metadata:
     beta.kubernetes.io/instance-type: "Dell-PowerEdge-R730"
     failure-domain.beta.kubernetes.io/zone: muc-a
     node-role.kubernetes.io/virt-node: ""
-  name: storm2
+  name: storm2.coe.muc.redhat.com
 spec: {}
