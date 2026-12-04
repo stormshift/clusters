@@ -4,7 +4,7 @@ metadata:
   name: localnet-br-ex-coe
 spec:
   nodeSelector:
-    node-role.kubernetes.io/virt-node: ''
+    node-role.kubernetes.io/worker: ''
   desiredState:
     ovn:
       bridge-mappings:
