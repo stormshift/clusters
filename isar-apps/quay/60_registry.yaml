@@ -37,3 +37,5 @@ spec:
       managed: true
     - kind: tls
       managed: false
+    - kind: cache
+      managed: true
