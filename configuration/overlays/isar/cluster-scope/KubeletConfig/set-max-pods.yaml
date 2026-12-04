@@ -7,5 +7,5 @@ spec:
     matchLabels:
       coe.redhat.com/kubeletconfig-set-max-pods: "true"
   kubeletConfig:
-    podsPerCore: 10
+    podsPerCore: 20
     maxPods: 2000
